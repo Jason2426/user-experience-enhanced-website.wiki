@@ -1,4 +1,4 @@
-Welcome to the user-experience-enhanced-website wiki!
+> Ontwerp en maak een website voor een opdrachtgever waarbij je de website verrijkt volgens het principe van progressive enhancement
 
 ## [Week 1]()
 
