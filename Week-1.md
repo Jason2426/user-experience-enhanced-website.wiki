@@ -1,10 +1,10 @@
 ## [Break the Web](https://github.com/Jason2426/break-the-web/wiki)
 > Het Web laten 'breken' door features van het platform bewust uit te zetten. Internet snelheid, afbeeldingen, custom fonts, kleur, muis en JavaScript.
 
-## F1
+## [1]()
 
 
-## F2 
+## [2]()
 
-## F3 
+## [3]()
 
