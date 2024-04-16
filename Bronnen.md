@@ -1,0 +1,1 @@
+[Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
