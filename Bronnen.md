@@ -1,1 +1,1 @@
-[Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
+## [Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
