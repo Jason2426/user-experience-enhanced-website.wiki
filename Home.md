@@ -1,11 +1,16 @@
 > Ontwerp en maak een website voor een opdrachtgever waarbij je de website verrijkt volgens het principe van progressive enhancement
 
 # [Week 1]()
+> Description
 
 # [Week 2]()
+> Description
 
 # [Week 3]()
+> Description
 
 ***
 
-# [Bronnen]()
+# [Bronnen 🔗 ](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Bronnen-%F0%9F%94%97)
+
+# []()
