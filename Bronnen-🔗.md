@@ -1,1 +1,2 @@
 ## [Lazy Loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
+> Lazy loading is een techniek die wordt gebruikt om de laadtijd van webpagina's te verbeteren door bepaalde bronnen, zoals afbeeldingen of video's, pas te laden wanneer ze nodig zijn.
