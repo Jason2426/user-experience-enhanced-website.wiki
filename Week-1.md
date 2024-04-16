@@ -5,6 +5,10 @@
 
 ## [Analyseren 🌀]()
 
+Doelen voor deze sprint en hoe ik alles ga aanpakken + taken onderverdelen. Gestructureerd te werk gaan en zoveel mogelijk leren. 
+
+***
+
 
 ## [2]()
 
