@@ -12,5 +12,6 @@
 ***
 
 # [Bronnen 🔗 ](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Bronnen-%F0%9F%94%97)
+> Handige links, documentatie of tutorials voor dit project.
 
 # []()
