@@ -5,7 +5,7 @@
 
 ## [Analyseren 🌀]()
 
-Doelen voor deze sprint en hoe ik alles ga aanpakken + taken onderverdelen. Gestructureerd te werk gaan en zoveel mogelijk leren. Client side Web speech api functie 
+Doelen voor deze sprint en hoe ik alles ga aanpakken + taken onderverdelen. Gestructureerd te werk gaan en zoveel mogelijk leren. Client side Web speech api functie. Share button fixen kwa styling met counter
 
 ***
 
