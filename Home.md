@@ -1,7 +1,7 @@
 > Ontwerp en maak een website voor een opdrachtgever waarbij je de website verrijkt volgens het principe van progressive enhancement
 
 # [Week 1 🌀]()
-> Description
+> Verbeteren van de website performance aan de hand van Core web vitals, CLS (cu
 
 # [Week 2 🌀]()
 > Description
