@@ -1,5 +1,5 @@
 ## [Core web vitals]()
-> ... 
+> Core Web Vitals zijn een paar belangrijke metingen die laten zien hoe snel een website laadt, hoe snel gebruikers ermee kunnen werken, en hoe stabiel de visuele ervaring is
 
-## [Layoutshift]()
-> Vaste waardes voor images uit de API halen 
+[Cumulative Layout Shift]()
+> CML meet hoeveel een webpagina visueel verschuift terwijl deze laadt. Dit kun je voorkomen door bijvoorbeeld images een vaste waarde te geven of dynamisch
