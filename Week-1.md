@@ -9,11 +9,11 @@ Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige 
 
 🎯 
 
-* Site kwa performance verbeteren 
-
-* Shares knop fixen met verschillende states, eerst ontwerp ervoor maken. 
+* Shares knop fixen met verschillende states.
 
 * Client side voorleesknop ontwerpen en maken. 
+
+* Site kwa performance verbeteren.
  
 ***
 
