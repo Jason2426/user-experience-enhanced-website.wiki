@@ -5,10 +5,9 @@
 
 ## [Analyseren 🌀](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)
 
+Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige sprint, nu verder. Doelen voor deze sprint : Gestructureerd te werk blijven gaan, zoveel mogelijk functies client sided maken zoals de Luister knop, daarnaast nog even de like/share button styling aanpassen en de performance van de site optimaliseren door aangeboden principes.
 
-Doelen voor deze sprint en hoe ik alles ga aanpakken + taken onderverdelen. Gestructureerd te werk gaan en zoveel mogelijk leren. Client side Web speech api functie. Share button fixen kwa styling met counter. Alle code overzetten. het gebruik van partials en ui states belangrijk deze weeK!
-
-Doelen voor deze week 
+🎯 
 
 * Site kwa performance verbeteren 
 
@@ -18,8 +17,10 @@ Doelen voor deze week
  
 ***
 
+## [Bouwen 🌀 ]()
 
-## [2]()
 
-## [3]()
+***
+
+## [Ontwerp 🌀 ]()
 
