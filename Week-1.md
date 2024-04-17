@@ -19,7 +19,8 @@ Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige 
 
 ## [Ontwerp 🌀 ]()
 
-## [UI States voor Like/Share knop]
+### [UI States voor Like/Share knop]()
+
 
 
 ***
