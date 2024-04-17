@@ -7,7 +7,7 @@ Probeer een manier te vinden om werkzaamheden te documenteren of schetsen die je
 
 ***
 
-Ik vind het fijn dat ik snel leer en weet toe te passen maar het voelt niet alsof ik nu mijn volle potentie waar make / bereik merendeels door de soort projecten die we krijgen en mijn motivatie. Natuurlijk ligt dit aan mezelf maar het zou fijn zijn als docenten tenminste proberen om een helpende de hand uit te steken. Dit zou ik natuurlijk kunnen vragen aan docenten maar het voelt alsof zij mij niet willen helpen omdat ik er weinig ben of minder moeite insteek als andere wat begrijpelijk is ;)
+Ik vind het fijn dat ik snel leer en weet toe te passen maar het voelt niet alsof ik nu mijn volle potentie waar kan maken / bereiken merendeels door de soort projecten die we krijgen en mijn motivatie. Natuurlijk ligt dit aan mezelf maar het zou fijn zijn als docenten tenminste proberen om een helpende de hand uit te steken. Dit zou ik natuurlijk kunnen vragen aan docenten maar het voelt alsof zij mij niet willen helpen omdat ik er weinig ben of minder moeite insteek als andere wat begrijpelijk is ;)
 
 Ik ben er inderdaad weinig omdat ik merk dat ik meer nuttige dingen kan doen in de tijd die ik heb dan aan het leren van andere, er zijn twee studenten waar ik kwa code naar op kijk en dat zijn Christopher en Jesse waar ik soms vragen aan stel en daarnaast help ik hun ook waar nodig.
 
