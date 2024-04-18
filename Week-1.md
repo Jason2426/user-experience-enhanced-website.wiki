@@ -132,8 +132,6 @@ Werkt nog niet volledig
 
 Luisterknop ontwerp
 
-Figma
-
 ***
 
 # Bouwen 🌀 
