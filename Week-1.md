@@ -3,7 +3,7 @@
 
 ***
 
-## [Analyseren 🌀](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)
+# [Analyseren 🌀](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)
 
 Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige sprint, nu verder. Doelen voor deze sprint : Gestructureerd te werk blijven gaan, zoveel mogelijk functies client sided maken zoals de Luister knop, daarnaast nog even de like/share button styling aanpassen en de performance van de site optimaliseren door aangeboden principes.
 
@@ -17,7 +17,7 @@ Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige 
  
 ***
 
-## [Ontwerpen 🌀 ](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)
+# [Ontwerpen 🌀 ](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)
 
 ### [Wireflow / User experience States voor Like/Share knop 🖥️ ✏️ ](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Ontwerpen#ui-states-voor-like-knop)
 > Ontwerp in Figma voor verschillende UI states voor de like knop.
@@ -25,7 +25,7 @@ Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige 
 
 ***
 
-## [Bouwen 🌀 ]()
+# [Bouwen 🌀 ]()
 Waarom Client side beter is als Server side ? 
 * Snellere interactie wat resulteert in betere performance 
 * Minder serverbelasting 
@@ -78,6 +78,21 @@ document.getElementById("likeBtn").addEventListener("click", async(event) => {
 CSS Verschillende UI States
 
 ```css
+Zero State 
+
+button {
+            display: inline-flex;
+            align-items: center;
+            border-radius: 2em;
+            background-color: inherit;
+            color: #AAAAAA;
+            font-size: 1em;
+            cursor: pointer;
+            border: solid 1px #AAAAAA;
+        }
+```
+
+```css
 Hover State 
 
 #likeBtn:hover {
@@ -104,6 +119,9 @@ Focus state
 Succes state 
 
 #likeBtn::after {
+
+border: solid 1px var(--accent-color);
+
             path {
                 fill: var(--accent-color);
                }
@@ -111,4 +129,11 @@ Succes state
 Werkt nog niet volledig
 ```
 ***
+
+# Ontwerpen 🌀 
+
+Luisterknop ontwerp
+
+***
+
 
