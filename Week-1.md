@@ -7,11 +7,11 @@
 
 Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige sprint, nu verder. Doelen voor deze sprint : Gestructureerd te werk blijven gaan, zoveel mogelijk functies client sided maken zoals de Luister knop, daarnaast nog even de like/share button styling aanpassen en de performance van de site optimaliseren door aangeboden principes.
 
-🎯 
+Week 1 🎯 
 
 * Shares/Likes knop fixen met ontwerp verschillende states. < Ook client side maken
 
-* Client side voorleesknop ontwerpen en maken. 
+* Client side voorlees knop ontwerpen en werkend maken met verschillende states. 
 
 * Site kwa performance verbeteren.
  
