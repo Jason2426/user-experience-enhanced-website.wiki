@@ -134,6 +134,28 @@ Werkt nog niet volledig
 
 Luisterknop ontwerp
 
+Figma
+
 ***
 
+# Bouwen 🌀 
+
+Stap 1 Core Javascript 
+
+```js
+/* Text to Speech function */
+
+const luisterBtn = document.querySelector('.listen-btn');
+
+luisterBtn.addEventListener('click', () => {
+    const contentText = document.querySelector('.article-content').textContent;
+    const speechSynthesis = window.speechSynthesis;
+    const speechText = new SpeechSynthesisUtterance(contentText);
+    speechText.lang = 'nl-NL'; // Set language to Dutch (Netherlands)
+    speechText.rate = 0.75; // Adjust the rate to make it slower (0.8 is slower than default)
+    // speechText.volume = 0.75; // Adjust the volume (0.5 is half of maximum volume)
+    speechSynthesis.speak(speechText);
+});
+
+````
 
