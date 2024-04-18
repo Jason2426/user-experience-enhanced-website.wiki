@@ -78,9 +78,37 @@ document.getElementById("likeBtn").addEventListener("click", async(event) => {
 CSS Verschillende UI States
 
 ```css
+Hover State 
 
+#likeBtn:hover {
+            /* Your styles for the hover state of the third button element */
+               border: solid 1px var(--accent-color);
 
+               path {
+                fill: var(--accent-color);
+               }
+        }
 ```
 
+```css
+Focus state 
+
+#likeBtn:focus {
+            path {
+                fill: var(--accent-color);
+               }
+        }
+```
+
+```css
+Succes state 
+
+#likeBtn::after {
+            path {
+                fill: var(--accent-color);
+               }
+        }
+Werkt nog niet volledig
+```
 ***
 
