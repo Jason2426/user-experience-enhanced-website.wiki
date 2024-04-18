@@ -8,7 +8,7 @@
 > De Web Speech API laat websites praten en luisteren. Het kan gesproken woorden omzetten naar tekst (spraakherkenning) zodat je bijvoorbeeld tegen een website kunt praten in plaats van te typen. Ook kan het tekst omzetten naar gesproken woorden (spraaksynthese)
 
 ## [Async await](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
->  Async in JavaScript wordt gebruikt om een asynchrone functie te definiëren. Zo'n functie kan taken uitvoeren zonder het hoofdprogramma te blokkeren.
+>  The async function declaration creates a [binding](https://developer.mozilla.org/en-US/docs/Glossary/Binding) of a new async function to a given name. The await keyword is permitted within the function body, enabling asynchronous, promise-based behavior to be written in a cleaner style and avoiding the need to explicitly configure promise chains.
 
 ## [Event: preventDefault](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault)
 > The preventDefault() method of the [Event](https://developer.mozilla.org/en-US/docs/Web/API/Event) interface tells the [user agent](https://developer.mozilla.org/en-US/docs/Glossary/User_agent) that if the event does not get explicitly handled, its default action should not be taken as it normally would be.
