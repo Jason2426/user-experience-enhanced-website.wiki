@@ -30,29 +30,41 @@ Waarom Client side beter is als Server side ?
 * Snellere interactie wat resulteert in betere performance 
 * Minder serverbelasting 
 
-Core Javascript voor Like Button
-```js
-/* Client sided like button */
+### Stap 1 Core
 
-document.getElementById("likeBtn").addEventListener("click", async () => {
-    // Get the post slug from the server side
-    const postSlug = '<%= post[0].slug %>';
+Core Javascript voor Like Button, voorheen kreeg ik een error wat met de post slug te maken had maar dit heb ik kunnen oplossen door de post slug uit het input element the halen.
+
+```js
+/* Client sided like function */
+
+//Add an event listener to the like button
+document.getElementById("likeBtn").addEventListener("click", async(event) => {
+   
+    event.preventDefault();
+
+    // Get the post slug from the hidden input field
+    const postSlugInput = document.querySelector('input[name="slug"]');
+    const postSlug = postSlugInput.value;
 
     try {
         // Send a POST request to the server to like the post
-        const response = await fetch(`/detail/${postSlug}`, {
+        const response = await fetch(`/detail/${postSlug}`, { 
             method: 'POST',
             headers: {
-                'Content-Type': 'application/json'
+                // Setting the request header to specify JSON content
+                'Content-Type': 'application/json' 
             },
-            body: JSON.stringify({ slug: postSlug })
+            // Sending the post slug as JSON in the request body
+            body: JSON.stringify({ slug: postSlug }) 
         });
 
-        // If the response is successful
+        // If the response is successful 
         if (response.ok) {
             // Update the share count displayed on the client side
             const shareCountElement = document.getElementById("shareCount");
-            shareCountElement.innerText = parseInt(shareCountElement.innerText) + 1;
+            // Incrementing the share count displayed on the client side
+            shareCountElement.innerText = parseInt(shareCountElement.innerText) + 1; 
+        //Otherwise log error
         } else {
             console.error('Error:', response.statusText);
         }
@@ -60,8 +72,10 @@ document.getElementById("likeBtn").addEventListener("click", async () => {
         console.error('Error:', error);
     }
 });
-
 ```
+### Stap 2 Enhancements 
+
+CSS Verschillende UI States
 
 ***
 
