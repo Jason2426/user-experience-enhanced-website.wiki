@@ -77,5 +77,10 @@ document.getElementById("likeBtn").addEventListener("click", async(event) => {
 
 CSS Verschillende UI States
 
+```css
+
+
+```
+
 ***
 
