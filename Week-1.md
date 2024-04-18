@@ -13,7 +13,7 @@ Week 1 🎯
 
 * Client side voorlees knop ontwerpen en werkend maken met verschillende states. 
 
-* Performance van de website optimaliseren, nog even kijken hoe. 
+* Performance van de website optimaliseren, nog even kijken hoe (PE, CLS, Tests). 
  
 ***
 
