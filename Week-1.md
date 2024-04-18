@@ -155,3 +155,5 @@ luisterBtn.addEventListener('click', () => {
 
 ````
 
+Stap 2 CSS Enhancements
+
