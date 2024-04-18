@@ -131,6 +131,7 @@ Werkt nog niet volledig /*>
 # [Ontwerpen 🌀](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)  
 
 ### [Luister knop UI States Ontwerp in Figma](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Ontwerpen#ui-states-voor-luister-knop)
+> Luisterknop met verschillende UI States, dit is een idee nog niet concreet.
 
 ***
 
