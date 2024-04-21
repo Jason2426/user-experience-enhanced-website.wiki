@@ -119,15 +119,13 @@ Focus state
 Succes state 
 
 #likeBtn::after {
+   border: solid 1px var(--accent-color);
+}
 
-border: solid 1px var(--accent-color);
+```
 
-            path {
-                fill: var(--accent-color);
-               }
-        }
-
-Verschillende UI States werken nog niet volledig.
+```js
+likeIcon.querySelector('path').setAttribute('fill', '#E84340');
 ```
 ***
 
@@ -171,7 +169,7 @@ Stap 2 CSS Enhancements
 
 Een oplossing zoeken voor het toevoegen van ALT teksten voor alle images op de website, na de break the web deeltaak ben ik er achter gekomen dat veel websites dit niet doen of vergeten te doen. Het beste zou zijn als RedPers zelf voor alle images in de database een speciaal object maken bvb : alt_tekst met bijpassende ALT teksten voor alle images die wij dan in de code zouden kunnen aanroepen. RedPers zou bvb alt teksten kunnen genereren aan de hand van AI. 
 
-# [Bouwen 🌀]() 
+### [Bouwen 🌀]() 
 
 Eventuele oplossing om alt teksten toe te voegen aan alle images. 
 ```html
@@ -180,8 +178,13 @@ Eventuele oplossing om alt teksten toe te voegen aan alle images.
   post[0].jetpack_featured_media_alt_text : "" %>">
 
 ```
+Naast het toevoegen van alt teksten wil en heb ik ook het loading="lazy" toegevoegd aan al mijn image elementen, wat de performance van de website ook zal verbeteren. Het enige wat hier dan dus mist zijn alt teksten voor alle images maar dat zou RedPers zelf moeten regelen. 
 
 ***
+
+# [Analyseren]()
+
+Mijn website doet het al redelijk goed kwa performance maar ik zal kijken of ik dit nog zou kunnen optimaliseren door naar de diagnostics van de lighthouse test te kijken. 
 
 ## [Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
 
