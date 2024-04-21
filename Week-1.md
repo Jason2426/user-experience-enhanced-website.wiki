@@ -19,8 +19,8 @@ Week 1 🎯
 
 # [Ontwerpen 🌀 ](https://d33v4339jhl8k0.cloudfront.net/docs/assets/5d92648a2c7d3a7e9ae1cfab/images/5e72b5f504286364bc96e951/file-PTMC3sn5R3.png)
 
-### [Wireflow / User experience States voor Like/Share knop 🖥️ ✏️ ](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Ontwerpen#ui-states-voor-like-knop)
-> Ontwerp in Figma voor verschillende UI states voor de like knop.
+### [Wireflow / UI States voor Like/Share knop 🖥️ ✏️ ](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Ontwerpen#ui-states-voor-like-knop)
+> Ontwerp in Figma voor verschillende UI states voor de like knop. Verschillende kleuren combinaties en dingen getest met als doel, zoveel mogelijk feedback voor de eindgebruiker.
 
 
 ***
