@@ -126,7 +126,8 @@ border: solid 1px var(--accent-color);
                 fill: var(--accent-color);
                }
         }
-Werkt nog niet volledig /*>
+
+Verschillende UI States werken nog niet volledig.
 ```
 ***
 
@@ -159,4 +160,26 @@ luisterBtn.addEventListener('click', () => {
 ````
 
 Stap 2 CSS Enhancements
+
+```css
+
+```
+
+***
+
+# [Analyseren 🌀]()
+
+Een oplossing zoeken voor het toevoegen van ALT teksten voor alle images op de website, na de break the web deeltaak ben ik er achter gekomen dat veel websites dit niet doen of vergeten te doen. Het beste zou zijn als RedPers zelf voor alle images in de database een speciaal object maken bvb : alt_tekst aanmaken voor alle images die wij dan in de code zouden kunnen aanroepen. Zij zouden bvb alt teksten kunnen genereren aan de hand van AI. 
+
+# [Bouwen 🌀]() 
+
+```html
+ <img src="<%= post.jetpack_featured_media_url %>" class="article-img" alt="<%= post.jetpack_featured_media_alt_text ? 
+  post[0].jetpack_featured_media_alt_text : "" %>">
+```
+
+## [Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
+
+
+
 
