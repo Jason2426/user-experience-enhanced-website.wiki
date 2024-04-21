@@ -9,7 +9,7 @@ Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige 
 
 **Week 1** 🎯 
 
-* Client side shares/likes knop ontwerpen en werken maken met verschillende states. 
+* Client side shares/likes knop ontwerpen en werkend maken met verschillende states. 
 
 * Client side voorlees knop ontwerpen en proberen werkend maken met verschillende states. 
 
