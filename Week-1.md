@@ -149,9 +149,9 @@ luisterBtn.addEventListener('click', () => {
     const contentText = document.querySelector('.article-content').textContent;
     const speechSynthesis = window.speechSynthesis;
     const speechText = new SpeechSynthesisUtterance(contentText);
-    speechText.lang = 'nl-NL'; // Set language to Dutch (Netherlands)
-    speechText.rate = 0.75; // Adjust the rate to make it slower (0.8 is slower than default)
-    // speechText.volume = 0.75; // Adjust the volume (0.5 is half of maximum volume)
+    speechText.lang = 'nl-NL'; // Set language to Dutch
+    speechText.rate = 0.75; // Adjust the rate to make it slower
+    // speechText.volume = 0.75; // Adjust the volume
     speechSynthesis.speak(speechText);
 });
 
