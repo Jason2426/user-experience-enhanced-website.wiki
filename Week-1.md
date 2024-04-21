@@ -188,3 +188,4 @@ Eventuele oplossing om alt teksten toe te voegen aan alle images.
 
 
 
+
