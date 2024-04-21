@@ -19,3 +19,5 @@
 ***
 
 # Others 
+
+## [Lazy Loading](https://web.dev/articles/browser-level-image-lazy-loading)
