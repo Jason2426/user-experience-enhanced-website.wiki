@@ -182,11 +182,14 @@ Naast het toevoegen van alt teksten wil en heb ik ook het loading="lazy" toegevo
 
 ***
 
-# [Analyseren]()
+# [Analyseren 🌀 ]()
 
 Mijn website doet het al redelijk goed kwa performance maar ik zal kijken of ik dit nog zou kunnen optimaliseren door naar de diagnostics van de lighthouse test te kijken. 
 
-## [Lazy loading](https://developer.mozilla.org/en-US/docs/Web/Performance/Lazy_loading)
+Een van de diagnostics die veel KiB zou kunnen besparen en dit zou de speed index kunnen verbeteren.
+[Properly size images](https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/?utm_source=lighthouse&utm_medium=devtools)
+
+
 
 
 
