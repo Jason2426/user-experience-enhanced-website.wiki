@@ -1,5 +1,8 @@
 Voorbeelden van gecombineerde en toegepaste aangeboden principes. 
 
+## [Progressive Enhancement]()
+> Hello
+
 ## [Core web vitals]()
 > Core Web Vitals zijn een paar belangrijke metingen die laten zien hoe snel een website laadt, hoe snel gebruikers ermee kunnen werken, en hoe stabiel de visuele ervaring is
 
