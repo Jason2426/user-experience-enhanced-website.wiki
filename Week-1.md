@@ -173,6 +173,7 @@ Een oplossing zoeken voor het toevoegen van ALT teksten voor alle images op de w
 
 # [Bouwen 🌀]() 
 
+Eventuele oplossing om alt teksten toe te voegen aan alle images. 
 ```html
 
  <img src="<%= post.jetpack_featured_media_url %>" class="article-img" alt="<%= post.jetpack_featured_media_alt_text ? 
