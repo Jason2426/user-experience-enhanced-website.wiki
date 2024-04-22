@@ -191,7 +191,7 @@ Mijn website doet het al redelijk goed kwa performance maar ik zal kijken of ik 
 
 Een van de diagnostics die veel KiB zou kunnen besparen en dit zou de speed index kunnen verbeteren. Hieronder de link met uitleg om het op te lossen
 
-### [Properly size images](https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/?utm_source=lighthouse&utm_medium=devtools)
+### [Properly size images / Bron van Chrome](https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/?utm_source=lighthouse&utm_medium=devtools)
 
 # [Bouwen 🌀 ]()
 
