@@ -5,7 +5,7 @@ Wat ik graag wil gaan ontwerpen en bouwen deze week 🎯
 
 * Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
 
-* Kijken of ik Lazy loading op een andere manier zou kunnen toepassen.
+* Kijken of ik Lazy loading op een andere/effectievere manier zou kunnen toepassen.
 
 * Luister knop verschillende states en functies bouwen zoals op pauze kunnen zetten. 
 
