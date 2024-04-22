@@ -3,9 +3,8 @@
 # [Week 1 🌀](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-1)
 > Verbeteren van de website performance aan de hand van Core web vitals, CLS (cumulative layout shifts)
 
-# [Week 2 🌀]()
-> Description
-
+# [Week 2 🌀](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-2)
+> Loading states, lazy loading en meer
 # [Week 3 🌀]()
 > Description
 
