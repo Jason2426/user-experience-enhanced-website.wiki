@@ -3,13 +3,15 @@ Wat ik graag wil gaan ontwerpen en bouwen deze week 🎯
 
 * Loading state voor de like button maken.
 
+* Feedback van code review verwerken. Ook voor de performance. 
+
 * Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
 
 * Kijken of ik Lazy loading op een andere/effectievere manier zou kunnen toepassen.
 
 * Luister knop verschillende states en functies bouwen zoals op pauze kunnen zetten. 
 
-* Scroll progress bar maken voor detailpage.
+* Scroll progress bar maken voor detailpage / Scroll driven animations 
 
 ***
 
