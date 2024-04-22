@@ -161,6 +161,8 @@ Stap 2 CSS Enhancements
 
 ```css
 
+/* Vervolg in week 2, eerst performance optimaliseren */ 
+
 ```
 
 ***
