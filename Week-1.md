@@ -178,7 +178,7 @@ Eventuele oplossing om alt teksten toe te voegen aan alle images.
   post[0].jetpack_featured_media_alt_text : "" %>">
 
 ```
-Naast het toevoegen van alt teksten wil en heb ik ook het loading="lazy" toegevoegd aan al mijn image elementen, wat de performance van de website ook zal verbeteren. Het enige wat hier dan dus mist zijn alt teksten voor alle images maar dat zou RedPers zelf moeten regelen. 
+Naast het toevoegen van alt teksten wil en heb ik ook het loading="lazy" element toegevoegd aan al mijn image elementen op de homepagina, wat de performance van de website ook zal verbeteren. Het enige wat hier dan dus mist zijn alt teksten voor alle images maar dat zou RedPers zelf moeten regelen. Daarnaast moet ik nog even kijken hoe ik het zo ga instellen dat alleen zichtbare fotos als eerst geladen worden. 
 
 ***
 
@@ -190,6 +190,7 @@ Een van de diagnostics die veel KiB zou kunnen besparen en dit zou de speed inde
 
 ### [Properly size images](https://developer.chrome.com/docs/lighthouse/performance/uses-responsive-images/?utm_source=lighthouse&utm_medium=devtools)
 
+# [Bouwen 🌀 ]()
 
 
 
