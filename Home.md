@@ -10,6 +10,11 @@
 
 ***
 
+# [Week 2 🌀](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Reflection-and-Review)
+> Lees hier mijn reflectie per week met vooral de nadruk op WAAROM iets goed of minder ging of gaat en de stappen die ik onderneem om het minder goede te kunnen voorkomen.
+
+***
+
 # [Bronnen 🔗 ](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Bronnen-%F0%9F%94%97)
 > Handige links, documentatie of tutorials voor dit project.
 
