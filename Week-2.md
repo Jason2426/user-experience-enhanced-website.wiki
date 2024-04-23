@@ -48,7 +48,7 @@ Feedback op Code Refactor verwerken. Keypoints : Kijken of ik het gebruik van pa
 
 ## Custom properties slimmer inzetten 🛃 
 
-Een lokale variable aangemaakt voor een margin die ik vaak gebruik in die stylesheet 10x. 
+Een lokale variable aangemaakt voor een margin die ik vaak gebruik in de desbetreffende stylesheet ongv 10x en een padding variable gemaakt. Zie de CSS hieronder. 
 
 /public/styles/detail.css
 
@@ -62,6 +62,12 @@ main {
 
 .action-bar {
         margin-top: calc(var(--default-margin));
+
+h2 {
+    --h2-padding: 20px;
+    padding-left: var(--h2-padding);
+    padding-right: var(--h2-padding);
+}
 ```
 
 ## @import vervangen 🛳️ 
