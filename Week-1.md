@@ -198,12 +198,9 @@ Een van de diagnostics die veel KiB zou kunnen besparen en dit zou de speed inde
 Oplossing Properly size images in code 
 
 ```html 
-
+ Vervolg in week 2 na workshop van Krijn
 ```
 
-```css
-
-```
 
 
 
