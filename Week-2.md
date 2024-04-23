@@ -1,7 +1,7 @@
 # [Analyseren 🌀 ]()
 Wat ik graag wil gaan ontwerpen en bouwen deze week 🎯 
 
-* Feedback van code review verwerken. Ook voor de performance.
+* Feedback van code review verwerken, natuurlijk ook voor de performance.
 
 * Loading state voor de like button maken.
 
@@ -70,7 +70,7 @@ h2 {
 }
 ```
 
-## @import vervangen 🛳️ 
+## @import element vervangen in stylesheets 🛳️ 
 
 /views/home.ejs
 
