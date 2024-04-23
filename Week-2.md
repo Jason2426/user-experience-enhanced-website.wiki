@@ -1,5 +1,5 @@
 # [Analyseren 🌀 ]()
-Wat ik graag wil gaan ontwerpen en bouwen deze week 🎯 
+🎯 Voor deze week
 
 * Feedback van code review verwerken, natuurlijk ook voor de performance.
 
