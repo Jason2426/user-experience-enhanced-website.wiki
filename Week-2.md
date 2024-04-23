@@ -1,7 +1,7 @@
 # [Analyseren 🌀 ]()
 Wat ik graag wil gaan ontwerpen en bouwen deze week 🎯 
 
-* Feedback van code review verwerken. Ook voor de performance. 
+* Feedback van code review verwerken. Ook voor de performance.
 
 * Loading state voor de like button maken.
 
