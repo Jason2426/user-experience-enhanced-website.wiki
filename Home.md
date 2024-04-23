@@ -10,7 +10,7 @@
 
 ***
 
-# [Week 2 🌀](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Reflection-and-Review)
+# [Reflection and Review](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Reflection-and-Review)
 > Lees hier mijn reflectie per week met vooral de nadruk op WAAROM iets goed of minder ging of gaat en de stappen die ik onderneem om het minder goede te kunnen voorkomen.
 
 ***
