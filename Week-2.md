@@ -48,22 +48,20 @@ Feedback op Code Refactor verwerken. Keypoints : Kijken of ik het gebruik van pa
 
 ## Custom properties slimmer inzetten 🛃 
 
-Fallback styles toegepast voor huisstijl kleuren 
+Een lokale variable aangemaakt voor een margin die ik meerdere keren gebruik. 
+
+/public/styles/detail.css
 
 ```css 
-    /* Global colors */
-    --main-bg-color: #F7F7F5;
-    --main-bg-color: (#F7F7F5, white);
-    --secondary-bg-color: #FFFFFF;
-    --secondary-bg-color: var(#FFFFFF, white);
-    --text-color: #000000;
-    --text-color: var(#000000, black);
-    --accent-color: #E84340;
-    --accent-color: var(#E84340, red);
-    --secondary-accent-color: #F2D930;
-    --secondary-accent-color: var(#F2D930, yellow);
-    --tertiary-accent-color: #5340E8;
-    --tertiary-accent-color: var(#5340E8, rgb(83, 55, 241));
+main {
+    --default-margin : 5%;
+    align-items: center;
+    margin: var(--default-margin);
+    margin-top: clamp(3rem, 2.5vw, 2rem);
+}
+
+.action-bar {
+        margin-top: calc(var(--default-margin));
 ```
 
 ## @import vervangen 🛳️ 
