@@ -48,7 +48,7 @@ Feedback op Code Refactor verwerken. Keypoints : Kijken of ik het gebruik van pa
 
 ## Custom properties slimmer inzetten 🛃 
 
-Een lokale variable aangemaakt voor een margin die ik meerdere keren gebruik. 
+Een lokale variable aangemaakt voor een margin die ik vaak gebruik in die stylesheet 10x. 
 
 /public/styles/detail.css
 
