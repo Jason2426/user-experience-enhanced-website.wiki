@@ -21,9 +21,31 @@ Daarnaast zal ik de site nogmaals kwa performance proberen te optimaliseren door
 
 # [Bouwen 🌀]()
 
-### [Analyseren 🌀]()
+## [Analyseren 🌀]()
 Feedback op Code Refactor verwerken. Keypoints : Kijken of ik het gebruik van partials handiger zou in kunnen zetten, Custom properties er slimmer in zetten in de plaats van het :root property. De @import rule vervangen door de link van de stylesheet op de gewilde paginas te zetten en het gebruik van feature queries minderen. 
 
+## Partials gebruik 
+
+
+**Dynamische titel voor website**
+
+/views/partials/head.ejs 
+
+```ejs
+ <title><%= title %></title>
+```
+
+/views/home.ejs 
+
+```ejs
+<%- include('./partials/head' , { title: 'Red Pers - Podium voor journalistiek' }) %>
+```
+
+/views/detail.ejs
+
+```ejs
+<%- include('./partials/head' , { title: post[0].title.rendered }) %>
+```
 
 
 
