@@ -3,9 +3,8 @@
 
 * Feedback van code review verwerken, natuurlijk ook voor de performance.
 
-* Loading state voor de like button maken.
 
-* Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
+* Loading state voor de like button maken.
 
 * Luister knop verschillende states en functies bouwen zoals op pauze kunnen zetten. (Misschien volgende sprint?)
 
