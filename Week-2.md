@@ -93,7 +93,7 @@ h2 {
 
 ### Opdracht Responsive Images  
 
-Helaas halen wij uit de RedPers database fotos die al in een bepaald format zijn gezet en die kunnen wij als devs helaas niet aanpassen. Dus voor de opdracht heb ik ervoor gekozen om het RedPers logo in verschillende formats aan de browser te bieden waardoor de ondersteunende browsers van het bepaalde format er ook een beetje op vooruit zal gaan kwa performance. Zie hieronder de HTML.
+Helaas halen wij uit de RedPers database fotos die al in een bepaald format zijn gezet en die kunnen wij zelf helaas niet aanpassen. Dus voor de opdracht heb ik ervoor gekozen om het RedPers logo in verschillende formats aan de browser te bieden waardoor de ondersteunende browsers van het bepaalde format er ook een beetje op vooruit zal gaan kwa performance. Zie hieronder de HTML.
 
 ```html
 
