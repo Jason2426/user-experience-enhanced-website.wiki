@@ -7,9 +7,7 @@
 
 * Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
 
-* Kijken of ik Lazy loading op een andere/effectievere manier zou kunnen toepassen.
-
-* Luister knop verschillende states en functies bouwen zoals op pauze kunnen zetten. 
+* Luister knop verschillende states en functies bouwen zoals op pauze kunnen zetten. (Misschien volgende sprint?)
 
 * Scroll progress bar maken voor detailpage / Scroll driven animations 
 
