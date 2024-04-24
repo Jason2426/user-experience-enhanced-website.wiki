@@ -89,18 +89,18 @@ h2 {
 
 ***
 
-# [Bouwen 🌀 ]()
+# [Bouwen 🌀]()
 
-Dus als er op de button word geklikt en het duurt een bepaalde aantal seconden langer als x aantal seconden wil ik het laad icoon laten zien tot dat die van state zou kunnen veranderen. 
+### Opdracht Responsive Images  
 
-```html 
+Helaas halen wij uit de RedPers database fotos die al in een bepaald format zijn gezet en die kunnen wij als devs helaas niet aanpassen. Dus voor de opdracht heb ik ervoor gekozen om het RedPers logo in verschillende formats aan de browser te bieden waardoor de ondersteunende browsers van het bepaalde format er ook een beetje op vooruit zal gaan kwa performance. Zie hieronder de HTML.
 
-```
+```html
 
-```css
-
-```
-
-```js
+       <picture>
+            <source srcset="/images/logo.avif" type="image/avif">
+            <source srcset="/images/logo.webp" type="image/webp">
+            <img src="/images/logo.png" class="logo_desktop" alt="Redpers logo">
+        </picture>
 
 ```
