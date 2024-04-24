@@ -3,6 +3,7 @@
 
 * Feedback van code review verwerken, natuurlijk ook voor de performance.
 
+* Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
 
 * Loading state voor de like button maken.
 
