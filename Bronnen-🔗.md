@@ -15,10 +15,12 @@
 ## [Event: preventDefault](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault)
 > The preventDefault() method of the [Event](https://developer.mozilla.org/en-US/docs/Web/API/Event) interface tells the [user agent](https://developer.mozilla.org/en-US/docs/Glossary/User_agent) that if the event does not get explicitly handled, its default action should not be taken as it normally would be.
 
-
 ***
 
 # Others 
 
 ## [Lazy Loading](https://web.dev/articles/browser-level-image-lazy-loading)
 > You can use the loading attribute to lazy-load images without the need to write custom lazy-loading code or use a separate JavaScript library. Here's a [demo](https://mathiasbynens.be/demo/img-loading-lazy) of the feature:
+
+## [Performance checklist / Smashing magazine](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
+> Everything you need to know to create fast experiences on the web today
