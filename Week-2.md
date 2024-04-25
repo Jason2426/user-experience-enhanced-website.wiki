@@ -15,6 +15,8 @@ Ik wil dus graag deze week de performance van mijn website nogmaals proberen te 
 
 Als ik tijd over heb eventueel een Scroll progress bar maken voor de detailpage aan de hand van Scroll driven animations, dit zou ik ook eventueel de volgende sprint kunnen doen. 
 
+Loading state maken als de gebruiker naar een ander pagina gaat https://antinomy.studio/
+
 ***
 
 # [Bouwen 🌀]()
