@@ -137,7 +137,7 @@ Testresultaten vorige sprint om te kunnen vergelijken : [Resultaten](https://git
 
 ## [Analyseren 🌀]()
 
-De scores zijn redelijk hetzelfde gebleven maar de SEO is daarin tegen wel veel verbeterd door wat meer [Meta info](https://developer.chrome.com/docs/lighthouse/seo/meta-description/?utm_source=lighthouse&utm_medium=devtools) toe te voegen. Er zijn en blijven een paar diagnostics die ik helaas niet eenvoudig zou kunnen oplossen, bijvoorbeeld 'Properly size images' omdat wij als RedPers de fotos uit een database halen die eigenlijk veels te groot zijn. Daarnaast heb ik wel geprobeerd om het logo in verschillende formats aan de browser te bieden als die ze ondersteund wat de performance een klein beetje heeft kunnen verbeteren. 
+De scores zijn redelijk hetzelfde gebleven maar de SEO is daarin tegen wel veel verbeterd door wat meer [Meta info](https://developer.chrome.com/docs/lighthouse/seo/meta-description/?utm_source=lighthouse&utm_medium=devtools) toe te voegen. Er zijn en blijven een paar diagnostics die ik helaas niet eenvoudig zou kunnen oplossen, bijvoorbeeld 'Properly size images' omdat wij als RedPers de fotos uit een database halen die eigenlijk veels te groot zijn. Daarnaast heb ik wel geprobeerd om het logo en de auteurs foto in verschillende formats aan de browser te bieden als die ze ondersteund wat de performance een klein beetje heeft kunnen verbeteren. 
 
 ### [Bouwen 🌀]()
 
