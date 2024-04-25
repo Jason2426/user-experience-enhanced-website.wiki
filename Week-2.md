@@ -86,6 +86,10 @@ h2 {
     <link rel="stylesheet" href="/styles/detail.css">
 ```
 
+## Feature queries effectiever toepassen 
+
+Voor bepaalde properties is de supports rule handig bijvoorbeeld display flex of grid maar voor veel voorkomende properties zoals margins en paddings niet. Hiervoor had ik ook feature queries geschreven maar die waren onnodig dus heb ik die weggehaald. 
+
 
 ***
 
