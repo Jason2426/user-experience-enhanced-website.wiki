@@ -86,9 +86,13 @@ h2 {
     <link rel="stylesheet" href="/styles/detail.css">
 ```
 
-## Feature queries effectiever toepassen 
+## Feature queries effectiever toepassen ❔ 
 
-Voor bepaalde properties is de supports rule handig bijvoorbeeld display flex of grid maar voor veel voorkomende properties zoals margins en paddings niet. Hiervoor had ik ook feature queries geschreven maar die waren onnodig dus heb ik die weggehaald. 
+Voor bepaalde properties is de supports rule handig bijvoorbeeld display flex of grid maar voor veel voorkomende properties zoals margins en paddings niet. Hiervoor had ik ook feature queries geschreven maar die waren onnodig dus heb ik die weggehaald. Daarnaast zou ik ook een feature query kunnen schrijven met meerdere properties in de plaats voor aparte classes.
+
+[FAQ about Supports rule](https://www.sitepoint.com/an-introduction-to-css-supports-rule-feature-queries/#:~:text=The%20%40supports%20rule%20is%20commonly,don't%20support%20these%20features.)
+> What are some common use cases for the @supports rule?
+The @supports rule is commonly used to progressively enhance a website by applying advanced CSS features only if they’re supported by the browser. This can include things like CSS Grid, Flexbox, custom properties, and more. It’s also used to provide fallback styles for browsers that don’t support these features.
 
 
 ***
