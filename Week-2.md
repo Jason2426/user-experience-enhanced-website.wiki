@@ -117,7 +117,38 @@ Helaas halen wij uit de RedPers database fotos die al in een bepaald format zijn
 
 Na de code refactor en wat andere dingen te hebben aangepast nogmaals de lighthouse test doen om te kijken of er verbeteringen zijn geboekt. 
 
+Testresultaten vorige sprint om te kunnen vergelijken : [Resultaten](https://github.com/Jason2426/the-web-is-for-everyone-interactive-functionality/wiki/Week-2-%F0%9F%8C%80#test-fase-2-)
+
+### Voorpagina/Home
+
 > Desktop
-<img width="418" alt="Screenshot 2024-04-15 at 12 00 21" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/6efa7819-2198-4c19-9405-4511e046afea">
+<img width="418" alt="" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/6efa7819-2198-4c19-9405-4511e046afea">
+
+> Mobiel
+<img width="418" alt="" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/033bb757-9a47-4608-856d-ac44c0777546">
+
+### Detailpage/Artikel pagina
+
+> Desktop 
+<img width="418" alt="" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/aa7507ea-fcb1-48c2-9bc0-1876b790e352">
+
+> Mobiel
+<img width="418" alt="" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/93d0be1e-8503-4c5e-9843-df6fe9147d91">
+
+## [Analyseren 🌀]()
+
+De scores zijn redelijk hetzelfde gebleven maar de SEO is daarin tegen wel veel verbeterd door wat meer [Meta info](https://developer.chrome.com/docs/lighthouse/seo/meta-description/?utm_source=lighthouse&utm_medium=devtools) toe te voegen 
+
+### [Bouwen 🌀]()
+```html 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Jason">
+    <meta name="title" content="RedPers podium voor journalistiek">
+    <meta name="description" 
+    content="Red Pers is hét podium voor journalistieke ontwikkeling,
+     door studenten en jongeren. Verfrissend en Vastberaden.">
+```
+
 
 
