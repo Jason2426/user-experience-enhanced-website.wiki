@@ -117,5 +117,7 @@ Helaas halen wij uit de RedPers database fotos die al in een bepaald format zijn
 
 Na de code refactor en wat andere dingen te hebben aangepast nogmaals de lighthouse test doen om te kijken of er verbeteringen zijn geboekt. 
 
-screenshots >>
+> Desktop
+<img width="418" alt="Screenshot 2024-04-15 at 12 00 21" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/6efa7819-2198-4c19-9405-4511e046afea">
+
 
