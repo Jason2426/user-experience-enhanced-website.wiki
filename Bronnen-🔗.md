@@ -15,6 +15,9 @@
 ## [Event: preventDefault](https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault)
 > The preventDefault() method of the [Event](https://developer.mozilla.org/en-US/docs/Web/API/Event) interface tells the [user agent](https://developer.mozilla.org/en-US/docs/Glossary/User_agent) that if the event does not get explicitly handled, its default action should not be taken as it normally would be.
 
+## [.map function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map)
+> The Map object holds key-value pairs and remembers the original insertion order of the keys. Any value (both objects and [primitive values](https://developer.mozilla.org/en-US/docs/Glossary/Primitive)) may be used as either a key or a value.
+
 ***
 
 # Others 
