@@ -151,7 +151,53 @@ Optimaliseren SEO
 
 ***
 
-### [Analyseren 🌀 ]
+# [Analyseren 🌀 ]()
+
+**Code review 26 April met Justus en Berat **
+> Cool dat je een promise al gebruikt. Je kan hier de diepte in de duiken en verder gaan, maar dat hoeft niet. Je snapt de code die je geschreven hebt en kan deze ook uitleggen als het gevraagd wordt, op bepaalde dingen zoals de catch:error's moet je nog naar kijken, ook op de manier waar je jouw variable schrijft.
+
+> Kies 1 van de manieren van code schrijven en pas die constitent toe. Je schrijft dezelfde code in andere documenten op een andere manier.
+
+> Alles heeft te maken met de Clean-Coding, het is nu belangrijk te kijken hoe je zo net mogelijke code kan schrijven. Dat is een volgende slag die je kan maken.
+
+Tijdens de code review heb ik aantekeningen gemaakt voor punten waar ik mijn code op zou kunnen optimaliseren. Zie de aantekeningen hieronder.
+
+```html 
+/* Notes */ 
+
+- Alle variables bij elkaar zetten en pas na de imports in het document [x]
+
+- Alle roots eerst definieren. [x]
+
+- regel 64 , 65 onnodig om variable weer aan te maken. Reques.params.slug in de plaats van ${postSlug}.[x]
+
+- Regel 53 likeBtn?.addEventListener.[x]
+
+- likeIcon en andere variablen buiten de functie declareren.  [x]
+
+- Een aanroep per promise.all, misschien graphQ. [0]
+
+- Eventueel map en of filter gebruiken in de plaats van forEach. [0]
+
+- Eerste twee images normaal en de rest op lazy loading.[0]
+
+- Regel 76 onnodige catches weghalen [0]
+
+- Script js functies eventueel opsplitsen. [0]
+
+- 53 async hoef ik niet te gebruiken. [0]
+```
+
+## [Bouwen 🌀]()
+
+### [Server JS code optimalisatie commit 1](https://github.com/Jason2426/user-experience-enhanced-website/commit/70675bdc629c308ab8819c5178cbede30c3895d8)
+> Alle url variables bij elkaar gezet en onnodig aangemaakte variables in een GET verwijderd. 
+
+### [Server JS en Script JS code optimalisatie commit 2](https://github.com/Jason2426/user-experience-enhanced-website/commit/929f78133ccc13cb712b15b118b99bd67f49f7df)
+> Onnodige if statements in script js verwijderd en '?' toegepast. Variables en selectors buiten click event gezet. Onnodig aangemaakte variables in functies verwijderd
+
+
+
 
 
 
