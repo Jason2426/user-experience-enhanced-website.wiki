@@ -1,21 +1,17 @@
 # [Analyseren 🌀 ]()
 🎯 Voor deze week
 
-* Feedback van code review verwerken, natuurlijk ook voor de performance.
+* Feedback van code review verwerken voor de performance.
 
 * Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
 
-* Loading state voor de like button maken.
+* Scroll progress bar maken voor detailpage / Scroll driven animations. 
 
-* Luister knop verschillende states en functies bouwen zoals op pauze kunnen zetten. (Misschien volgende sprint?)
-
-* Scroll progress bar maken voor detailpage / Scroll driven animations 
-
-Ik wil dus graag deze week de performance van mijn website nogmaals proberen te optimaliseren door de aangeboden principes van deze week toe te passen op mijn project. Daarnaast ga ik ook de feedback van Krijn voor de code review proberen te verwerken wat ook gaat zorgen voor een betere performance. Als ik weet hoe, wil ik graag ook een loading state toepassen voor meerdere functies en sections op mijn pagina.
+Ik wil dus graag deze week de performance van mijn website nogmaals proberen te optimaliseren door de aangeboden principes van deze week toe te passen op mijn project. Daarnaast ga ik ook de feedback van Krijn voor de code review verwerken wat ook gaat zorgen voor een betere performance. Als ik weet hoe, wil ik graag ook een loading state toepassen voor meerdere functies en sections op mijn pagina.
 
 Als ik tijd over heb eventueel een Scroll progress bar maken voor de detailpage aan de hand van Scroll driven animations, dit zou ik ook eventueel de volgende sprint kunnen doen. 
 
-Loading state maken als de gebruiker naar een ander pagina gaat https://antinomy.studio/
+Loading state maken als de gebruiker naar een ander pagina gaat https://antinomy.studio/ in volgende sprint?
 
 ***
 
@@ -154,6 +150,8 @@ Optimaliseren SEO
 ```
 
 ***
+
+### [Analyseren 🌀 ]
 
 
 
