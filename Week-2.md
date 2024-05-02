@@ -1,9 +1,9 @@
 # [Analyseren 🌀 ]()
 🎯 Voor deze week
 
-* Feedback van code review verwerken voor de performance.
+* Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test en door aangeboden principes. 
 
-* Performance van de site verbeteren door diagnostics op te lossen van Lighthouse test. 
+* Feedback van code review verwerken voor de performance.
 
 * Scroll progress bar maken voor detailpage / Scroll driven animations. 
 
@@ -153,7 +153,7 @@ Optimaliseren SEO
 
 # [Analyseren 🌀 ]()
 
-**Code review 26 April met Justus en Berat **
+**Code review 26 April met Justus en Berat**
 > Cool dat je een promise al gebruikt. Je kan hier de diepte in de duiken en verder gaan, maar dat hoeft niet. Je snapt de code die je geschreven hebt en kan deze ook uitleggen als het gevraagd wordt, op bepaalde dingen zoals de catch:error's moet je nog naar kijken, ook op de manier waar je jouw variable schrijft.
 
 > Kies 1 van de manieren van code schrijven en pas die constitent toe. Je schrijft dezelfde code in andere documenten op een andere manier.
@@ -190,11 +190,16 @@ Tijdens de code review heb ik aantekeningen gemaakt voor punten waar ik mijn cod
 
 ## [Bouwen 🌀]()
 
-### [Server JS code optimalisatie commit 1](https://github.com/Jason2426/user-experience-enhanced-website/commit/70675bdc629c308ab8819c5178cbede30c3895d8)
+Zie hieronder de commits voor het verbeteren van mijn Server js en Script js code. 
+
+### [Server JS commit 1](https://github.com/Jason2426/user-experience-enhanced-website/commit/70675bdc629c308ab8819c5178cbede30c3895d8)
 > Alle url variables bij elkaar gezet en onnodig aangemaakte variables in een GET verwijderd. 
 
-### [Server JS en Script JS code optimalisatie commit 2](https://github.com/Jason2426/user-experience-enhanced-website/commit/929f78133ccc13cb712b15b118b99bd67f49f7df)
+### [Server JS en Script JS commit 2](https://github.com/Jason2426/user-experience-enhanced-website/commit/929f78133ccc13cb712b15b118b99bd67f49f7df)
 > Onnodige if statements in script js verwijderd en '?' toegepast. Variables en selectors buiten click event gezet. Onnodig aangemaakte variables in functies verwijderd
+
+### [Server JS commit 3](https://github.com/Jason2426/user-experience-enhanced-website/commit/635cfdd71bbc8e21463e853298c0586c3175577f)
+> Use of .map instead of forEach and removed unnecessary catch blocks. 
 
 
 
