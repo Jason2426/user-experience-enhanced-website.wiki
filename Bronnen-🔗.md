@@ -27,3 +27,5 @@
 
 ## [Performance checklist / Smashing magazine](https://www.smashingmagazine.com/2021/01/front-end-performance-2021-free-pdf-checklist/)
 > Everything you need to know to create fast experiences on the web today
+
+## [Scroll indicator with HTML,CSS & Javascript](https://www.w3schools.com/howto/howto_js_scroll_indicator.asp)
