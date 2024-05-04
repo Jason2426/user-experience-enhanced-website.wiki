@@ -207,11 +207,19 @@ Zie hieronder de commits voor het verbeteren van mijn Server js en Script js cod
 
 Om nogmaals te kijken of de performance erop vooruit is gegaan na het optimaliseren van mijn JS code, heb ik weer de lighthouse test gedaan. Zie hieronder de resultaten. 
 
-> Desktop Voorpagina Score
+> Desktop Voorpagina
 <img width="450" alt="Screenshot 2024-05-04 at 23 55 37" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/3dfa6e1b-9263-41a8-80d5-a3fab849707f">
 
-> 
+> Mobiel Voorpagina
+<img width="450" alt="Screenshot 2024-05-04 at 23 59 38" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/dbe53a91-ac33-475c-b331-906c351d9825">
 
+> Desktop Detailpage
+<img width="450" alt="Screenshot 2024-05-05 at 00 06 07" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/40b9967d-ff32-495a-8dff-2d7759c9e6cb">
+
+> Mobiel Detailpage
+/// 
+
+De resultaten zijn redelijk hetzelfde gebleven het grootste probleem bij het optimaliseren van de performance ligt nog steeds bij 'Properly size images' wat wij als RedPers niet kunnen doen omdat we de foto's uit een DB halen en die al groot zijn en vaste waardes hebben. 
 
 
 
