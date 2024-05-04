@@ -8,7 +8,7 @@ Het gaat allemaal wat langzamer als verwacht, ik probeer gestructureerd te werk 
 
 ## Week 2
 
-In week 2 heb ik 
+Code review feedback van Krijn verwerkt wat erg leerzaam en effectief was bijvoorbeeld het slimmer gebruiken van partials en custom properties heeft me een nieuwe en effectievere manier laten zien. 
 
 ## Week 3
 
