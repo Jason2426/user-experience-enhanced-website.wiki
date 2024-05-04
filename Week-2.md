@@ -109,6 +109,8 @@ Helaas halen wij uit de RedPers database fotos die al in een bepaald format zijn
 
 ```
 
+***
+
 # [Testen 🌀]()
 
 Na de code refactor en wat andere dingen te hebben aangepast nogmaals de lighthouse test doen om te kijken of er verbeteringen zijn geboekt. 
@@ -188,7 +190,9 @@ Tijdens de code review heb ik aantekeningen gemaakt voor punten waar ik mijn cod
 - 53 async hoef ik niet te gebruiken. [0]
 ```
 
-## [Bouwen 🌀]()
+***
+
+# [Bouwen 🌀]()
 
 Zie hieronder de commits voor het verbeteren van mijn Server js en Script js code. 
 
@@ -203,7 +207,7 @@ Zie hieronder de commits voor het verbeteren van mijn Server js en Script js cod
 
 ***
 
-## [Testen 🌀]()
+# [Testen 🌀]()
 
 Om nogmaals te kijken of de performance erop vooruit is gegaan na het optimaliseren van mijn JS code, heb ik weer de lighthouse test gedaan. Zie hieronder de resultaten. 
 
@@ -219,7 +223,9 @@ Om nogmaals te kijken of de performance erop vooruit is gegaan na het optimalise
 > Mobiel Detailpage
 /// 
 
-De resultaten zijn redelijk hetzelfde gebleven het grootste probleem bij het optimaliseren van de performance ligt nog steeds bij 'Properly size images' wat wij als RedPers niet kunnen doen omdat we de foto's uit een DB halen en die al groot zijn en vaste waardes hebben. 
+## [Analyseren 🌀 ]()
+De resultaten zijn nogmaals redelijk hetzelfde gebleven het grootste probleem bij het optimaliseren van de performance ligt nog steeds bij 'Properly size images' wat wij als RedPers niet kunnen doen omdat we de foto's uit een DB halen en die al groot zijn en vaste waardes hebben. 
 
+Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de performance waarschijnlijk een klein beetje heeft kunnen verbeteren en daarnaast heb ik ook mijn Javascript geoptimaliseerd. 
 
-
+***
