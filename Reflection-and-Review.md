@@ -10,6 +10,8 @@ Het gaat allemaal wat langzamer als verwacht, ik probeer gestructureerd te werk 
 
 Code review feedback van Krijn verwerkt wat erg leerzaam en effectief was bijvoorbeeld het slimmer gebruiken van partials en custom properties heeft me een nieuwe en effectievere manier laten zien. 
 
+Code review over Server.js en script.js code was erg leerzaam, Justus gaf goede tips over hoe ik mijn code zou kunnen optimaliseren en vertelde dat de beste manier was om dit in kleine stappen te doen. 
+
 ## Week 3
 
 In week 2 heb ik 
