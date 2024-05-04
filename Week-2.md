@@ -201,6 +201,16 @@ Zie hieronder de commits voor het verbeteren van mijn Server js en Script js cod
 ### [Server JS commit 3](https://github.com/Jason2426/user-experience-enhanced-website/commit/635cfdd71bbc8e21463e853298c0586c3175577f)
 > Gebruik van .map functie in de plaats van een foreach En onnodige .catch blocks verwijderd. 
 
+***
+
+## [Testen 🌀]()
+
+Om nogmaals te kijken of de performance erop vooruit is gegaan na het optimaliseren van mijn JS code, heb ik weer de lighthouse test gedaan. Zie hieronder de resultaten. 
+
+> Desktop Voorpagina Score
+<img width="450" alt="Screenshot 2024-05-04 at 23 55 37" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/3dfa6e1b-9263-41a8-80d5-a3fab849707f">
+
+> 
 
 
 
