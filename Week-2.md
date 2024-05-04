@@ -226,6 +226,6 @@ Om nogmaals te kijken of de performance erop vooruit is gegaan na het optimalise
 ## [Analyseren 🌀 ]()
 De resultaten zijn nogmaals redelijk hetzelfde gebleven het grootste probleem bij het optimaliseren van de performance ligt nog steeds bij 'Properly size images' wat wij als RedPers niet kunnen doen omdat we de foto's uit een DB halen en die al groot zijn en vaste waardes hebben. 
 
-Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de performance waarschijnlijk een klein beetje heeft kunnen verbeteren en daarnaast heb ik ook mijn Javascript geoptimaliseerd. 
+Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de performance waarschijnlijk een klein beetje heeft kunnen verbeteren en daarnaast heb ik ook mijn Javascript geoptimaliseerd waarin ik onnodige JS uit mijn code gehaald heb. 
 
 ***
