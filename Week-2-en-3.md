@@ -240,6 +240,25 @@ Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de perf
 
 [Can I use - View transitions](https://caniuse.com/?search=view%20transition)
 
+> Javascript code - VTA
+```js
+// Definieer een functie genaamd spaNavigate met een parameter genaamd data
+function spaNavigate(data) {
+  // Controleer of de browser deze API niet ondersteunt - Progressive Enhancement
+  if (!document.startViewTransition) {
+    // Voer een update van de DOM uit op een of andere manier met de data
+    updateTheDOMSomehow(data);
+    // Cancel de functie hier als er geen ondersteuning is voor de API
+    return;
+  }
+
+ // Maak een snapshot van huidige staat
+  document.startViewTransition(() => updateTheDOMSomehow(data));
+}
+
+```
+
+
 
 
 
