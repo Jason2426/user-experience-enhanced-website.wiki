@@ -1,3 +1,5 @@
+# Week 2
+
 # [Analyseren 🌀 ]()
 🎯 Voor deze week
 
@@ -229,3 +231,13 @@ De resultaten zijn nogmaals redelijk hetzelfde gebleven het grootste probleem bi
 Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de performance waarschijnlijk een klein beetje heeft kunnen verbeteren en daarnaast heb ik ook mijn Javascript geoptimaliseerd waarin ik onnodige JS uit mijn code gehaald heb. 
 
 ***
+***
+***
+
+# Week 3
+
+# [Analyseren 🌀]() 
+
+Workshop View Transitions
+
+
