@@ -30,4 +30,15 @@
 
 ## [Scroll indicator with HTML,CSS & Javascript](https://www.w3schools.com/howto/howto_js_scroll_indicator.asp)
 
-## [View page transitions](https://simple-set-demos.glitch.me/)
+## View-transitions links 
+
+### [12 days of web - intro to](https://12daysofweb.dev/2023/view-transitions/)
+
+### [DEV chrome - smooth and simple transitions ](https://12daysofweb.dev/2023/view-transitions/)
+
+### [Getting started with View Transitions on multi-page apps](https://daverupert.com/2023/05/getting-started-view-transitions/)
+
+### [Examples of](https://mpa-view-transitions-sandbox.netlify.app/)
+
+### [Example of](https://simple-set-demos.glitch.me/batman-transition/)
+
