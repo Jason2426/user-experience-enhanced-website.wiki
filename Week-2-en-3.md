@@ -309,8 +309,12 @@ Simpel ontwerp schets, nog niet helemaal concreet maar tijdens het bouwen zal ik
 
 <img width="500px" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/a87a7df1-c5dd-4237-bb54-a9f12acb717c">
 
+### [Bouwen 🌀]()
 
-
+```html
+<a href="/detail/<%= post.slug %>" aria-label="<%- post.title.rendered %>" tabindex="0"
+style="view-transition-name= <%- post.id %>;">
+```
 
 
 
