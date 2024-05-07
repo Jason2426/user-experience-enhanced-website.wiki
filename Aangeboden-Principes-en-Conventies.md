@@ -9,5 +9,8 @@ Voorbeelden van gecombineerde en toegepaste aangeboden principes.
 ## [Cumulative Layout Shift]()
 > CML meet hoeveel een webpagina visueel verschuift terwijl deze laadt. Dit kun je voorkomen door bijvoorbeeld images een vaste waarde te geven of dynamisch
 
+## [Perceived Performance]()
+> Lazy loading, loading states en hoe je er voor kan zorgen dat gebruikers een website als snel ervaren
+
 ## [View-transitions](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-2-en-3#analyseren--2)
 > View-transitions zijn visuele effecten die optreden wanneer je tussen verschillende pagina's of weergaven schakelt op een website
