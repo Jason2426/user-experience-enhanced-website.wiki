@@ -15,5 +15,5 @@ Voorbeelden van gecombineerde en toegepaste aangeboden principes.
 ## [Responsive Images]()
 > Hoe je images kunt gebruiken in je website volgens het principe van Progressive Enhancement
 
-## [View-transitions](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-2-en-3#analyseren--2)
+## [Client-Side scripting voor UX](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-2-en-3#analyseren--2)
 > View-transitions zijn visuele effecten die optreden wanneer je tussen verschillende pagina's of weergaven schakelt op een website
