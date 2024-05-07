@@ -1,4 +1,4 @@
-# Week 2
+# Week 2 
 
 # [Analyseren 🌀 ]()
 🎯 Voor deze week
@@ -239,6 +239,9 @@ Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de perf
 # [Analyseren 🌀]() 
 
 [Can I use - View transitions](https://caniuse.com/?search=view%20transition)
+
+```html 
+
 
 > Javascript code - VTA
 ```js
