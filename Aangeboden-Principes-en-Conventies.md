@@ -12,5 +12,8 @@ Voorbeelden van gecombineerde en toegepaste aangeboden principes.
 ## [Perceived Performance]()
 > Lazy loading, loading states en hoe je er voor kan zorgen dat gebruikers een website als snel ervaren
 
+## [Responsive Images]()
+> Hoe je images kunt gebruiken in je website volgens het principe van Progressive Enhancement
+
 ## [View-transitions](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-2-en-3#analyseren--2)
 > View-transitions zijn visuele effecten die optreden wanneer je tussen verschillende pagina's of weergaven schakelt op een website
