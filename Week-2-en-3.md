@@ -240,9 +240,9 @@ Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de perf
 
 [Can I use - View transitions](https://caniuse.com/?search=view%20transition)
 
->HTML code 
+>HTML
 ```html 
-
+// Stelt de instellingen in van de overgangsweergave
 <meta name="view-transition" content="same-origin" />
 
 ```
@@ -262,6 +262,34 @@ function spaNavigate(data) {
  // Maak een snapshot van huidige staat
   document.startViewTransition(() => updateTheDOMSomehow(data));
 }
+
+> CSS 
+```
+@keyframes fade-in {
+    from { opacity: 0; }
+  }
+  
+  @keyframes fade-out {
+    to { opacity: 0; }
+  }
+  
+  @keyframes slide-from-right {
+    from { transform: translateX(50px); }
+  }
+  
+  @keyframes slide-to-left {
+    to { transform: translateX(-50px); }
+  }
+  
+  ::view-transition-old(root) {
+    animation: 120ms cubic-bezier(0.4, 0, 1, 1) both fade-out,
+      400ms cubic-bezier(0.4, 0, 0.2, 1) both slide-to-left;
+  }
+  
+  ::view-transition-new(root) {
+    animation: 180ms cubic-bezier(0, 0, 0.2, 1) 150ms both fade-in,
+      400ms cubic-bezier(0.4, 0, 0.2, 1) both slide-from-right;
+  }
 
 ```
 
