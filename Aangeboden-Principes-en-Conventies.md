@@ -3,7 +3,7 @@ Voorbeelden van gecombineerde en toegepaste aangeboden principes.
 ## [Progressive Enhancement]()
 > Hello
 
-## [Core web vitals]()
+## [Core web vitals](https://github.com/Jason2426/break-the-web/wiki)
 > Core Web Vitals zijn een paar belangrijke metingen die laten zien hoe snel een website laadt, hoe snel gebruikers ermee kunnen werken, en hoe stabiel de visuele ervaring is
 
 ## [Cumulative Layout Shift]()
