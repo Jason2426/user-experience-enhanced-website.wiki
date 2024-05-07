@@ -238,7 +238,7 @@ Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de perf
 
 # [Analyseren 🌀]() 
 
-[Can I use - View transitions](https://caniuse.com/?search=view%20transition)
+**[Can I use - View transitions](https://caniuse.com/?search=view%20transition)** word nog niet gesupport door alle browsers om deze reden schrijven we altijd een if statement om te checken of de browser de API support. Zo niet hebben we een fallback functie klaar staan of voer niks uit.
 
 >HTML
 ```html 
@@ -262,9 +262,10 @@ function spaNavigate(data) {
  // Maak een snapshot van huidige staat
   document.startViewTransition(() => updateTheDOMSomehow(data));
 }
-
-> CSS 
 ```
+
+> CSS crossfade animatie van chrome documentatie
+```css
 @keyframes fade-in {
     from { opacity: 0; }
   }
