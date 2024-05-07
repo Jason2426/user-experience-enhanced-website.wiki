@@ -13,7 +13,7 @@ Best fijn dat ik mijn code netjes en gestructureerd heb achtergelaten de vorige 
 
 * Client side voorlees knop ontwerpen en proberen werkend maken met verschillende states. 
 
-* Performance van de website optimaliseren, nog even kijken hoe (PE, CLS, Tests, Lazy Loading). 
+* Performance van de website optimaliseren, nog even kijken voor (PE, CLS, Tests, Lazy Loading). 
  
 ***
 
