@@ -238,7 +238,9 @@ Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de perf
 
 # [Analyseren 🌀]() 
 
-**[Can I use - View transitions](https://caniuse.com/?search=view%20transition)** word nog niet gesupport door alle browsers om deze reden schrijven we altijd een if statement om te checken of de browser de API support. Zo niet hebben we een fallback functie klaar staan of voer niks uit.
+**[Can I use - View transitions](https://caniuse.com/?search=view%20transition)** word nog niet gesupport door alle browsers om deze reden schrijven we altijd een if statement om te checken of de browser de API support. Zo niet hebben we een fallback functie klaar staan.
+
+### [Bouwen 🌀]()
 
 >HTML
 ```html 
@@ -293,6 +295,21 @@ function spaNavigate(data) {
   }
 
 ```
+
+### [Analyseren 🌀]()
+
+Wat ik net heb gebouwd is een simpele crossfade view-transition uit de [documentatie](https://developer.chrome.com/docs/web-platform/view-transitions/#the_simplest_transition_a_cross-fade) van Chrome voor Devs. 
+
+Nu wil ik gaan proberen om een andere view-transition te bouwen iets wat lijkt op die van [Antinomy studios](https://antinomy.studio/) aan de hand van view-transition op multi-apps. Gekregen documentatie van krijn : [Getting started with view transitions on multi-page apps](https://daverupert.com/2023/05/getting-started-view-transitions/)
+
+### [Ontwerp 🌀]() 
+
+Simpel ontwerp schets, nog niet helemaal concreet maar tijdens het bouwen zal ik kijken hoe ver ik kom en of ik het mooier zou kunnen maken. 
+
+
+<img width="500px" src="https://github.com/Jason2426/user-experience-enhanced-website/assets/143999883/a87a7df1-c5dd-4237-bb54-a9f12acb717c">
+
+
 
 
 
