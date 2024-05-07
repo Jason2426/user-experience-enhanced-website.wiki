@@ -1,7 +1,7 @@
 Voorbeelden van gecombineerde en toegepaste aangeboden principes. 
 
-## [Progressive Enhancement]()n
-> Hello
+## [Progressive Enhancement](https://github.com/Jason2426/user-experience-enhanced-website/wiki/Week-1#bouwen--)
+> Principe binnen webontwikkeling dat er voor zorgt dat [websites](https://onlinemarketingagency.nl/marketingtermen/website/) en webapplicaties die moderne technologieën gebruiken, toch zullen werken in browsers waarin deze functies niet worden ondersteund.
 
 ## [Core web vitals](https://github.com/Jason2426/break-the-web/wiki) 
 > Core Web Vitals zijn een paar belangrijke metingen die laten zien hoe snel een website laadt, hoe snel gebruikers ermee kunnen werken, en hoe stabiel de visuele ervaring is
