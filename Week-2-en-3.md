@@ -240,8 +240,12 @@ Ik heb ook alle errors die in de console log terecht kwamen opgelost wat de perf
 
 [Can I use - View transitions](https://caniuse.com/?search=view%20transition)
 
+>HTML code 
 ```html 
 
+<meta name="view-transition" content="same-origin" />
+
+```
 
 > Javascript code - VTA
 ```js
